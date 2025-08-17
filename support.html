@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" 
+          content="default-src 'self';
+                   script-src 'self';
+                   style-src 'self' 'unsafe-inline';
+                   img-src 'self' data:;
+                   connect-src 'none';
+                   frame-src 'none';
+                   object-src 'none';
+                   base-uri 'self';
+                   form-action 'none';
+                   font-src 'self';
+                   media-src 'none';
+                   worker-src 'none'">
+    <title>Anime4k FX Support - サポート</title>
+    <style>
+        :root {
+            --primary: #1a237e;
+            --secondary: #ff4081;
+            --background: linear-gradient(135deg, #f5f6fa 0%, #e8eaf6 100%);
+            --card-bg: rgba(255, 255, 255, 0.9);
+            --text: #2c3e50;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --anime-pink: #ff4081;
+            --anime-blue: #1a237e;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        body {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px;
+            font-family: 'M PLUS Rounded 1c', sans-serif;  
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--background);
+        }
+
+        h1, h2 {
+            color: var(--anime-blue);
+            font-weight: 700;
+            position: relative;
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        h1::after {
+            content: '✨';
+            position: absolute;
+            right: -40px;
+            top: -10px;
+            font-size: 1.5rem;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        .hero {
+            background: var(--anime-blue);
+            color: white;
+            padding: 60px 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 64, 129, 0.1) 20%, transparent 20%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .step-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .step {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease;
+            border: 2px solid var(--anime-blue);
+            position: relative;
+        }
+
+        .step:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .step-number {
+            display: inline-block;
+            background: var(--anime-pink);
+            color: white;
+            width: 40px;
+            height: 40px;
+            text-align: center;
+            line-height: 40px;
+            border-radius: 50%;
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+        }
+
+        .faq-container {
+            margin: 60px 0;
+        }
+
+        .faq {
+            background: var(--card-bg);
+            margin: 15px 0;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 1px solid var(--anime-blue);
+        }
+
+        .faq:hover {
+            transform: scale(1.02);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .faq-question {
+            font-weight: 600;
+            color: var(--anime-blue);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question span {
+            color: var(--anime-pink);
+            font-size: 1.2rem;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 60px;
+            padding-top: 40px;
+            border-top: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .footer-links a {
+            color: var(--anime-blue);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .footer-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--anime-pink);
+            transition: width 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--anime-pink);
+        }
+
+        .footer-links a:hover::after {
+            width: 100%;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 20px;
+            }
+            
+            .hero {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Anime4k FX Support - サポート</h1>
+
+    <div class="hero">
+        <h2>Experience Anime Like Never Before</h2>
+        <p>Unlock the true potential of your anime streaming with real-time enhancement</p>
+    </div>
+
+    <div class="step-container">
+        <div class="step">
+            <div class="step-number">1</div>
+            <h3>Installation</h3>
+            <p>Add Anime4k FX to your browser and access the control panel through the toolbar icon.</p>
+            <img src="icons/install-example.png" alt="Installation Example">
+        </div>
+
+        <div class="step">
+            <div class="step-number">2</div>
+            <h3>Activation</h3>
+            <p>Enable the upscaler for each video session through the control panel interface.</p>
+            <img src="icons/enable-example.png" alt="Enable Example">
+        </div>
+
+        <div class="step">
+            <div class="step-number">3</div>
+            <h3>Verification</h3>
+            <p>Confirm activation through the FPS counter overlay on your video player.</p>
+            <img src="icons/fps-example.png" alt="FPS Counter Example">
+        </div>
+    </div>
+
+    <div class="faq-container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq" onclick="toggleFAQ(this)">
+            <div class="faq-question">
+                Why does the upscaler need to be enabled for each video?
+                <span>▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>This is a security measure implemented by modern browsers to prevent unauthorized access to video content.</p>
+            </div>
+        </div>
+
+        <div class="faq" onclick="toggleFAQ(this)">
+            <div class="faq-question">
+                Which video platforms are supported?
+                <span>▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>Anime4k FX works with most major video streaming platforms, excluding DRM-protected content.</p>
+            </div>
+        </div>
+
+        <div class="faq" onclick="toggleFAQ(this)">
+            <div class="faq-question">
+                How can I verify the upscaler is working?
+                <span>▼</span>
+            </div>
+            <div class="faq-answer">
+                <p>The FPS counter overlay is the primary indicator of active upscaling.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-links">
+        <a href="privacy.html" target="_blank">Privacy Policy</a>
+        <a href="options.html" target="_blank">Settings</a>
+        <a href="mailto:support@yourdomain.com">Contact Support</a>
+    </div>
+
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.querySelector('.faq-answer');
+            const isOpen = answer.style.maxHeight;
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-answer').forEach(el => {
+                if (el !== answer) {
+                    el.style.maxHeight = null;
+                    el.parentElement.querySelector('span').textContent = '▼';
+                }
+            });
+
+            // Toggle current FAQ
+            answer.style.maxHeight = isOpen ? null : answer.scrollHeight + 'px';
+            element.querySelector('span').textContent = isOpen ? '▼' : '▲';
+        }
+    </script>
+</body>
+</html>

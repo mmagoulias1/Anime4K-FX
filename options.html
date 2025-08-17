@@ -1,0 +1,46 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" 
+          content="default-src 'self';
+                   script-src 'self' 'unsafe-inline';
+                   style-src 'self' 'unsafe-inline';
+                   img-src 'self' data:;
+                   connect-src 'none';
+                   frame-src 'none';
+                   object-src 'none';
+                   base-uri 'self';
+                   form-action 'none';
+                   font-src 'self';
+                   media-src 'none';
+                   worker-src 'none'">
+    <title>Anime4k FX Options</title>
+  </head>
+  <body>
+    <noscript>
+      You need to enable JavaScript to run this app.
+    </noscript>
+    <div id="first-run-warning" style="display: none; background: #fff3d4; padding: 15px; margin-bottom: 20px;">
+      ⚠️ Remember to enable the upscaler for each new video session and check the FPS counter!
+    </div>
+    <h2>
+            Anime4k    FX
+    </h2>
+    <div id="root">
+      <div class="logo">
+        <img src="icons/on/icon128.png" alt="Anime4k FX Logo">
+      </div>
+    </div>
+    <div class="site-management">
+      <h3>Enabled Websites</h3>
+      <div id="site-list"></div>
+      <input type="text" id="new-site" placeholder="Enter domain (e.g. hianime.to)">
+      <button id="add-site">Add Website</button>
+    </div>
+    <div style="text-align: center; margin-top: 20px;">
+        <a href="privacy.html" target="_blank">View Privacy Policy</a>
+    </div>
+    <script src="js/options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "addons": {
+    "anime4kfx@yourdomain.com": {
+      "updates": [
+        {
+          "version": "0.0.3",
+          "update_link": "https://your-legitimate-domain.com/downloads/anime4kfx.xpi"
+        }
+      ]
+    }
+  }
+} 
